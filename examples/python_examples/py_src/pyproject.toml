@@ -5,7 +5,7 @@ description = "Example ASGI app for the secure-container-image Python base"
 # Must match the Python in the runtime base (distroless python3-debian13).
 requires-python = ">=3.13,<3.14"
 dependencies = [
-    "pandas>=2.3",
+    "pandas>=3.1.2",
     "uvicorn>=0.35",
 ]
 
