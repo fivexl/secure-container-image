@@ -6,7 +6,7 @@ description = "Example ASGI app for the secure-container-image Python base"
 requires-python = ">=3.13,<3.14"
 dependencies = [
     "pandas>=2.3",
-    "uvicorn>=0.35",
+    "uvicorn>=0.56.0",
 ]
 
 [tool.uv]
